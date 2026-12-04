@@ -1,4 +1,8 @@
-import LeanComputationalGeometry.Polygon.ConvexRegion
+module
+
+public import LeanComputationalGeometry.Polygon.ConvexRegion
+
+@[expose] public section
 
 /-!
 # Boundary and interior of a strictly convex polygon

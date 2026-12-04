@@ -1,7 +1,11 @@
-import LeanComputationalGeometry.ExactRational
-import LeanComputationalGeometry.Triangle
-import LeanComputationalGeometry.ExactHull
-import Mathlib.Analysis.Convex.Join
+module
+
+public import LeanComputationalGeometry.ExactRational
+public import LeanComputationalGeometry.Triangle
+public import LeanComputationalGeometry.ExactHull
+public import Mathlib.Analysis.Convex.Join
+
+@[expose] public section
 
 /-!
 # Clipping a convex hull by a half-plane

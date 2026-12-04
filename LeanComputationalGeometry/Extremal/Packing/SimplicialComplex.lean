@@ -1,5 +1,9 @@
-import LeanComputationalGeometry.Extremal.Area
-import LeanComputationalGeometry.Extremal.TriangulationFaces
+module
+
+public import LeanComputationalGeometry.Extremal.Area
+public import LeanComputationalGeometry.Extremal.TriangulationFaces
+
+@[expose] public section
 
 /-!
 # Finite planar simplicial complexes

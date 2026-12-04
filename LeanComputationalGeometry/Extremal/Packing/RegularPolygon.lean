@@ -1,4 +1,8 @@
-import LeanComputationalGeometry.Point
+module
+
+public import LeanComputationalGeometry.Point
+
+@[expose] public section
 
 /-! # Regular polygon point configurations -/
 

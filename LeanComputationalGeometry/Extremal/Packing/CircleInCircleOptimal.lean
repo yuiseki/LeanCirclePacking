@@ -1,5 +1,9 @@
-import LeanComputationalGeometry.Extremal.Packing.CircleInCircleReduction
-import LeanComputationalGeometry.Extremal.Packing.CircleInCircleAngularBound
+module
+
+public import LeanComputationalGeometry.Extremal.Packing.CircleInCircleReduction
+public import LeanComputationalGeometry.Extremal.Packing.CircleInCircleAngularBound
+
+@[expose] public section
 
 /-! # Exact small circle-in-circle optima -/
 

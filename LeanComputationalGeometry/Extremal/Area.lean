@@ -1,7 +1,11 @@
-import LeanComputationalGeometry.Triangle
-import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
-import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
-import Mathlib.Analysis.Convex.Measure
+module
+
+public import LeanComputationalGeometry.Triangle
+public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+public import Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace
+public import Mathlib.Analysis.Convex.Measure
+
+@[expose] public section
 
 /-!
 # The area of a triangle is its Lebesgue measure

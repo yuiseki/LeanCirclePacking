@@ -1,5 +1,9 @@
-import LeanComputationalGeometry.Extremal.Packing.Basic
-import Mathlib.Analysis.Normed.Module.Basic
+module
+
+public import LeanComputationalGeometry.Extremal.Packing.Basic
+public import Mathlib.Analysis.Normed.Module.Basic
+
+@[expose] public section
 
 /-! # Euclidean disk geometry for finite packings -/
 

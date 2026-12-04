@@ -1,8 +1,12 @@
-import LeanComputationalGeometry.Extremal.Packing.Basic
-import Mathlib.Data.Finset.Lattice.Fold
-import Mathlib.Analysis.Normed.Module.RieszLemma
-import Mathlib.Topology.MetricSpace.HausdorffDistance
-import Mathlib.Algebra.Group.Pointwise.Set.Scalar
+module
+
+public import LeanComputationalGeometry.Extremal.Packing.Basic
+public import Mathlib.Data.Finset.Lattice.Fold
+public import Mathlib.Analysis.Normed.Module.RieszLemma
+public import Mathlib.Topology.MetricSpace.HausdorffDistance
+public import Mathlib.Algebra.Group.Pointwise.Set.Scalar
+
+@[expose] public section
 
 /-! # Compact extremal separation
 

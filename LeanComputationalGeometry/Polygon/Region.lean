@@ -1,4 +1,8 @@
-import LeanComputationalGeometry.Polygon.Winding
+module
+
+public import LeanComputationalGeometry.Polygon.Winding
+
+@[expose] public section
 
 /-!
 # The region a polygon bounds

@@ -1,4 +1,8 @@
-import LeanComputationalGeometry.Extremal.Area
+module
+
+public import LeanComputationalGeometry.Extremal.Area
+
+@[expose] public section
 
 /-!
 # A fan of `n - 2` triangles with disjoint interiors

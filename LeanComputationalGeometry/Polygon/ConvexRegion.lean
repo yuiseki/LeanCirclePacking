@@ -1,5 +1,9 @@
-import LeanComputationalGeometry.Polygon.StrictConvex
-import LeanComputationalGeometry.Polygon.Certificate
+module
+
+public import LeanComputationalGeometry.Polygon.StrictConvex
+public import LeanComputationalGeometry.Polygon.Certificate
+
+@[expose] public section
 
 /-!
 # The region of a strictly convex polygon is its convex hull

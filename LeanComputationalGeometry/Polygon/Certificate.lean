@@ -1,4 +1,8 @@
-import LeanComputationalGeometry.Polygon.EarClip
+module
+
+public import LeanComputationalGeometry.Polygon.EarClip
+
+@[expose] public section
 
 /-!
 # Checking a triangulation

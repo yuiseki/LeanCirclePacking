@@ -1,4 +1,8 @@
-import LeanComputationalGeometry.Polygon.TwoEars
+module
+
+public import LeanComputationalGeometry.Polygon.TwoEars
+
+@[expose] public section
 
 /-!
 # Ear clipping

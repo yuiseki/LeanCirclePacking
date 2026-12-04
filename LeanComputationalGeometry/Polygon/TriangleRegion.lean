@@ -1,4 +1,8 @@
-import LeanComputationalGeometry.Polygon.Region
+module
+
+public import LeanComputationalGeometry.Polygon.Region
+
+@[expose] public section
 
 /-!
 # A triangle's winding region is the triangle

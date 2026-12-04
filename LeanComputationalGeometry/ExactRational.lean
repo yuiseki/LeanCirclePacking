@@ -1,7 +1,11 @@
-import LeanComputationalGeometry.SegmentDistance
-import LeanComputationalGeometry.Circle
-import LeanComputationalGeometry.Transform
-import LeanComputationalGeometry.Exact
+module
+
+public import LeanComputationalGeometry.SegmentDistance
+public import LeanComputationalGeometry.Circle
+public import LeanComputationalGeometry.Transform
+public import LeanComputationalGeometry.Exact
+
+@[expose] public section
 
 /-!
 # Exact rational constructions

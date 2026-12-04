@@ -1,5 +1,9 @@
-import LeanComputationalGeometry.Extremal.Packing.Compactness
-import Mathlib.Algebra.Group.Pointwise.Set.Scalar
+module
+
+public import LeanComputationalGeometry.Extremal.Packing.Compactness
+public import Mathlib.Algebra.Group.Pointwise.Set.Scalar
+
+@[expose] public section
 
 /-! # Minimum container scale
 

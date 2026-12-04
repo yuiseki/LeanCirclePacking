@@ -1,6 +1,10 @@
-import LeanComputationalGeometry.Distance
-import Mathlib.Geometry.Euclidean.Sphere.Basic
-import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
+module
+
+public import LeanComputationalGeometry.Distance
+public import Mathlib.Geometry.Euclidean.Sphere.Basic
+public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
+
+@[expose] public section
 
 /-!
 # Circumcircles and the InCircle predicate

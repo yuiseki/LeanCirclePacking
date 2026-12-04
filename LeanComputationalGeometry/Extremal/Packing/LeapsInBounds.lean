@@ -1,5 +1,9 @@
-import LeanComputationalGeometry.Extremal.Packing.CircleInCircleOptimal
-import Mathlib.Analysis.SpecialFunctions.Sqrt
+module
+
+public import LeanComputationalGeometry.Extremal.Packing.CircleInCircleOptimal
+public import Mathlib.Analysis.SpecialFunctions.Sqrt
+
+@[expose] public section
 
 /-! # Leaps in Bounds interface compatibility
 

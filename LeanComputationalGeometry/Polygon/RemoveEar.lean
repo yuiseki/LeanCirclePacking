@@ -1,6 +1,10 @@
-import LeanComputationalGeometry.Polygon.Ear
-import LeanComputationalGeometry.Polygon.SignedArea
-import LeanComputationalGeometry.Polygon.TriangleRegion
+module
+
+public import LeanComputationalGeometry.Polygon.Ear
+public import LeanComputationalGeometry.Polygon.SignedArea
+public import LeanComputationalGeometry.Polygon.TriangleRegion
+
+@[expose] public section
 
 /-!
 # Cutting off an ear

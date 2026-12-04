@@ -1,6 +1,10 @@
-import LeanComputationalGeometry.Orientation
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
-import Mathlib.Data.Fin.Basic
+module
+
+public import LeanComputationalGeometry.Orientation
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
+public import Mathlib.Data.Fin.Basic
+
+@[expose] public section
 
 /-!
 # Small ears of a closed polygon, from its L1 perimeter

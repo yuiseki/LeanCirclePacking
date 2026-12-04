@@ -1,4 +1,8 @@
-import Mathlib.Geometry.Euclidean.Triangle
+module
+
+public import Mathlib.Geometry.Euclidean.Triangle
+
+@[expose] public section
 
 /-! # Radial distance formulas in real inner product spaces -/
 

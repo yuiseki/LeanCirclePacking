@@ -1,5 +1,9 @@
-import LeanComputationalGeometry.Triangle
-import LeanComputationalGeometry.Segment
+module
+
+public import LeanComputationalGeometry.Triangle
+public import LeanComputationalGeometry.Segment
+
+@[expose] public section
 
 /-!
 # Order types and the Grassmann–Plücker relations

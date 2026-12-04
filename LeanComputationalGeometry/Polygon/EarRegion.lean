@@ -1,6 +1,10 @@
-import LeanComputationalGeometry.Polygon.RemoveEar
-import LeanComputationalGeometry.Polygon.WindingTopology
-import Mathlib.Analysis.Convex.Between
+module
+
+public import LeanComputationalGeometry.Polygon.RemoveEar
+public import LeanComputationalGeometry.Polygon.WindingTopology
+public import Mathlib.Analysis.Convex.Between
+
+@[expose] public section
 
 /-!
 # The region of an ear

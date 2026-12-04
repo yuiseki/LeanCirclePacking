@@ -1,5 +1,9 @@
-import LeanComputationalGeometry.ExactPolygon
-import LeanComputationalGeometry.Polygon.EarClip
+module
+
+public import LeanComputationalGeometry.ExactPolygon
+public import LeanComputationalGeometry.Polygon.EarClip
+
+@[expose] public section
 
 /-!
 # Computable simplicity test and ear clipping over `Int`

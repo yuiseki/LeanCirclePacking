@@ -1,4 +1,8 @@
-import LeanComputationalGeometry.Polygon.Region
+module
+
+public import LeanComputationalGeometry.Polygon.Region
+
+@[expose] public section
 
 /-!
 # The winding number off the boundary is locally constant

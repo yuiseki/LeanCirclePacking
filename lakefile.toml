@@ -1,0 +1,32 @@
+name = "lean-circle-packing"
+version = "0.1.0"
+defaultTargets = ["LeanComputationalGeometry", "LeanCirclePacking", "Challenge", "Solution", "LeanCirclePackingAudit", "ExternalStatementMatch"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "56a005855ea17e0b0958f73ec801ae140b0a1679"
+
+[[lean_lib]]
+name = "LeanComputationalGeometry"
+globs = ["LeanComputationalGeometry.+"]
+
+[[lean_lib]]
+name = "LeanCirclePacking"
+roots = ["LeanCirclePacking"]
+
+[[lean_lib]]
+name = "Challenge"
+roots = ["Challenge"]
+
+[[lean_lib]]
+name = "Solution"
+roots = ["Solution"]
+
+[[lean_lib]]
+name = "LeanCirclePackingAudit"
+roots = ["LeanCirclePacking.Axioms"]
+
+[[lean_lib]]
+name = "ExternalStatementMatch"
+roots = ["ExternalStatementMatch"]

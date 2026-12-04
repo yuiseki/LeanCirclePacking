@@ -1,6 +1,10 @@
-import LeanComputationalGeometry.Point
-import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
-import Mathlib.LinearAlgebra.AffineSpace.FiniteDimensional
+module
+
+public import LeanComputationalGeometry.Point
+public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
+public import Mathlib.LinearAlgebra.AffineSpace.FiniteDimensional
+
+@[expose] public section
 
 /-!
 # Orientation

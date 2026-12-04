@@ -1,6 +1,10 @@
-import LeanComputationalGeometry.Polygon.Convex
-import LeanComputationalGeometry.Polygon.EraseVertex
-import Mathlib.Analysis.Convex.Between
+module
+
+public import LeanComputationalGeometry.Polygon.Convex
+public import LeanComputationalGeometry.Polygon.EraseVertex
+public import Mathlib.Analysis.Convex.Between
+
+@[expose] public section
 
 /-!
 # Strictly convex polygons are simple and counterclockwise

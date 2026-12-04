@@ -1,5 +1,9 @@
-import LeanComputationalGeometry.Triangle
-import Mathlib.Logic.Equiv.Fin.Rotate
+module
+
+public import LeanComputationalGeometry.Triangle
+public import Mathlib.Logic.Equiv.Fin.Rotate
+
+@[expose] public section
 
 /-!
 # Polygons: raw rings and simple polygons

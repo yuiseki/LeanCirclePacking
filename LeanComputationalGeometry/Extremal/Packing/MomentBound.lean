@@ -1,6 +1,10 @@
-import LeanComputationalGeometry.Point
-import Mathlib.Analysis.InnerProductSpace.Basic
-import Mathlib.LinearAlgebra.Dimension.Finite
+module
+
+public import LeanComputationalGeometry.Point
+public import Mathlib.Analysis.InnerProductSpace.Basic
+public import Mathlib.LinearAlgebra.Dimension.Finite
+
+@[expose] public section
 
 /-! # Second moments of finite point configurations -/
 

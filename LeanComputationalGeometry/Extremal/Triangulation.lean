@@ -1,5 +1,9 @@
-import LeanComputationalGeometry.Extremal.ConvexPolygon
-import LeanComputationalGeometry.Clip
+module
+
+public import LeanComputationalGeometry.Extremal.ConvexPolygon
+public import LeanComputationalGeometry.Clip
+
+@[expose] public section
 
 /-!
 # Triangulating a finite point set: `2n − h − 2` triangles

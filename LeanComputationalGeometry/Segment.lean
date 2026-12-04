@@ -1,6 +1,10 @@
-import LeanComputationalGeometry.Orientation
-import Mathlib.Analysis.Convex.Segment
-import Mathlib.Order.Interval.Set.UnorderedInterval
+module
+
+public import LeanComputationalGeometry.Orientation
+public import Mathlib.Analysis.Convex.Segment
+public import Mathlib.Order.Interval.Set.UnorderedInterval
+
+@[expose] public section
 
 /-!
 # Segments and their intersection

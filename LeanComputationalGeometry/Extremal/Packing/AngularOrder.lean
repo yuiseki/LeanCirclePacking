@@ -1,9 +1,13 @@
-import LeanComputationalGeometry.Point
-import LeanComputationalGeometry.Extremal.Packing.RadialDistance
-import Mathlib.Analysis.SpecialFunctions.Complex.Arg
-import Mathlib.Analysis.Complex.Angle
-import Mathlib.Data.List.Sort
-import Mathlib.Order.Prod.Lex.Basic
+module
+
+public import LeanComputationalGeometry.Point
+public import LeanComputationalGeometry.Extremal.Packing.RadialDistance
+public import Mathlib.Analysis.SpecialFunctions.Complex.Arg
+public import Mathlib.Analysis.Complex.Angle
+public import Mathlib.Data.List.Sort
+public import Mathlib.Order.Prod.Lex.Basic
+
+@[expose] public section
 
 /-! # Polar coordinates for planar configurations -/
 

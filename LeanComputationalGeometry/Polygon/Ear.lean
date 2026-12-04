@@ -1,5 +1,9 @@
-import LeanComputationalGeometry.Polygon.Region
-import LeanComputationalGeometry.TriangleCrossing
+module
+
+public import LeanComputationalGeometry.Polygon.Region
+public import LeanComputationalGeometry.TriangleCrossing
+
+@[expose] public section
 
 /-!
 # Ears

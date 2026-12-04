@@ -1,4 +1,8 @@
-import LeanComputationalGeometry.Polygon.RemoveEar
+module
+
+public import LeanComputationalGeometry.Polygon.RemoveEar
+
+@[expose] public section
 
 /-!
 # Removing a vertex from a list ring
@@ -46,10 +50,10 @@ theorem val_prev_eq_ite (P : RawPolygon) (j : Fin P.n) :
   split_ifs at h ⊢ <;> omega
 
 /-- The index map of `relabelEraseIdx`, as a function on values. -/
-private def eraseShift (N k j : ℕ) : ℕ := if k ≤ j then j - k else j + N - k
+def eraseShift (N k j : ℕ) : ℕ := if k ≤ j then j - k else j + N - k
 
 /-- Its inverse. -/
-private def eraseUnshift (N k m : ℕ) : ℕ := if m + k < N then m + k else m + k - N
+def eraseUnshift (N k m : ℕ) : ℕ := if m + k < N then m + k else m + k - N
 
 /-- Erasing entry `k` of a list ring is cutting vertex `k` off as an ear, up to where the ring
 starts. -/

@@ -1,5 +1,9 @@
-import LeanComputationalGeometry.Orientation
-import Mathlib.Analysis.InnerProductSpace.PiL2
+module
+
+public import LeanComputationalGeometry.Orientation
+public import Mathlib.Analysis.InnerProductSpace.PiL2
+
+@[expose] public section
 
 /-!
 # Dot products, squared distances and projection

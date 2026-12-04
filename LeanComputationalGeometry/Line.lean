@@ -1,4 +1,8 @@
-import LeanComputationalGeometry.Distance
+module
+
+public import LeanComputationalGeometry.Distance
+
+@[expose] public section
 
 /-!
 # Lines

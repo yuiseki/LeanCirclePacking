@@ -1,6 +1,10 @@
-import LeanComputationalGeometry.Extremal.Configuration
-import Mathlib.Analysis.Normed.Module.Ball.Pointwise
-import Mathlib.Analysis.Normed.MulAction
+module
+
+public import LeanComputationalGeometry.Extremal.Configuration
+public import Mathlib.Analysis.Normed.Module.Ball.Pointwise
+public import Mathlib.Analysis.Normed.MulAction
+
+@[expose] public section
 
 /-! # Finite equal-radius ball packings
 

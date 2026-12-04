@@ -1,11 +1,15 @@
-import LeanComputationalGeometry.Extremal.Packing.Compactness
-import LeanComputationalGeometry.Extremal.Packing.ContainerScale
-import LeanComputationalGeometry.Extremal.Packing.RegularPolygon
-import LeanComputationalGeometry.Extremal.Packing.DiskGeometry
-import LeanComputationalGeometry.Extremal.Packing.AreaBound
-import LeanComputationalGeometry.Extremal.Packing.MomentBound
-import Mathlib.Analysis.Normed.Module.Ball.Pointwise
-import Mathlib.Algebra.Group.Pointwise.Set.Scalar
+module
+
+public import LeanComputationalGeometry.Extremal.Packing.Compactness
+public import LeanComputationalGeometry.Extremal.Packing.ContainerScale
+public import LeanComputationalGeometry.Extremal.Packing.RegularPolygon
+public import LeanComputationalGeometry.Extremal.Packing.DiskGeometry
+public import LeanComputationalGeometry.Extremal.Packing.AreaBound
+public import LeanComputationalGeometry.Extremal.Packing.MomentBound
+public import Mathlib.Analysis.Normed.Module.Ball.Pointwise
+public import Mathlib.Algebra.Group.Pointwise.Set.Scalar
+
+@[expose] public section
 
 /-! # Circle-in-circle packing as a unit-disk maximin problem -/
 
@@ -23,7 +27,7 @@ noncomputable def unitDiskMaxSeparation (n : ℕ) (hn : 2 ≤ n) : ℝ :=
 
 /-- The maximum equal-ball radius in the closed unit disk of the computational
 plane. -/
-private theorem unitDisk_compl_nonempty :
+theorem unitDisk_compl_nonempty :
     (Metric.closedBall (0 : Point2D) 1)ᶜ.Nonempty := by
   let p : Point2D := Point2D.mk 2 0
   have hp : ‖p‖ = 2 := by

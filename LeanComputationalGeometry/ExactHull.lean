@@ -1,7 +1,11 @@
-import LeanComputationalGeometry.ExactEarClip
-import LeanComputationalGeometry.Polygon.Convex
-import LeanComputationalGeometry.Polygon.EraseVertex
-import LeanComputationalGeometry.ExactSort
+module
+
+public import LeanComputationalGeometry.ExactEarClip
+public import LeanComputationalGeometry.Polygon.Convex
+public import LeanComputationalGeometry.Polygon.EraseVertex
+public import LeanComputationalGeometry.ExactSort
+
+@[expose] public section
 
 /-!
 # Exact convex hulls: a certificate checker and Andrew's monotone chain

@@ -1,4 +1,8 @@
-import LeanComputationalGeometry.Polygon.Diagonal
+module
+
+public import LeanComputationalGeometry.Polygon.Diagonal
+
+@[expose] public section
 
 /-!
 # Two ears

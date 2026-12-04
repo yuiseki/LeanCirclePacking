@@ -1,5 +1,9 @@
-import LeanComputationalGeometry.Extremal.Packing.AngularOrder
-import LeanComputationalGeometry.Extremal.Packing.CircleInCircleReduction
+module
+
+public import LeanComputationalGeometry.Extremal.Packing.AngularOrder
+public import LeanComputationalGeometry.Extremal.Packing.CircleInCircleReduction
+
+@[expose] public section
 
 /-! # Angular lower bounds for circle-in-circle packing -/
 

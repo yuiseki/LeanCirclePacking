@@ -1,14 +1,18 @@
-import LeanComputationalGeometry.Extremal.Packing.Oler
-import LeanComputationalGeometry.Extremal.Packing.OlerPolygon
-import LeanComputationalGeometry.Extremal.Packing.SimplicialComplex
-import LeanComputationalGeometry.Extremal.Packing.AreaBound
-import LeanComputationalGeometry.Extremal.Width
-import LeanComputationalGeometry.Extremal.TriangulationFaces
-import LeanComputationalGeometry.Polygon.ConvexBoundary
-import Mathlib.Topology.GDelta.Basic
-import Mathlib.Analysis.SpecificLimits.Basic
-import Mathlib.Topology.Order.OrderClosed
-import Mathlib.Topology.Basic
+module
+
+public import LeanComputationalGeometry.Extremal.Packing.Oler
+public import LeanComputationalGeometry.Extremal.Packing.OlerPolygon
+public import LeanComputationalGeometry.Extremal.Packing.SimplicialComplex
+public import LeanComputationalGeometry.Extremal.Packing.AreaBound
+public import LeanComputationalGeometry.Extremal.Width
+public import LeanComputationalGeometry.Extremal.TriangulationFaces
+public import LeanComputationalGeometry.Polygon.ConvexBoundary
+public import Mathlib.Topology.GDelta.Basic
+public import Mathlib.Analysis.SpecificLimits.Basic
+public import Mathlib.Topology.Order.OrderClosed
+public import Mathlib.Topology.Basic
+
+@[expose] public section
 
 /-! # Oler estimates for finite planar simplicial complexes -/
 

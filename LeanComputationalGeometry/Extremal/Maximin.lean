@@ -1,6 +1,10 @@
-import LeanComputationalGeometry.Point
-import Mathlib.Topology.Order.Compact
-import Mathlib.Topology.Order.Lattice
+module
+
+public import LeanComputationalGeometry.Point
+public import Mathlib.Topology.Order.Compact
+public import Mathlib.Topology.Order.Lattice
+
+@[expose] public section
 
 /-!
 # Maximin problems on finite configurations

@@ -1,5 +1,9 @@
-import LeanComputationalGeometry.Extremal.Ear
-import LeanComputationalGeometry.Extremal.Fan
+module
+
+public import LeanComputationalGeometry.Extremal.Ear
+public import LeanComputationalGeometry.Extremal.Fan
+
+@[expose] public section
 
 /-!
 # Convex polygons: global convexity, monotone chains and the L1 perimeter

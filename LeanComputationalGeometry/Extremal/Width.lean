@@ -1,9 +1,13 @@
-import LeanComputationalGeometry.Extremal.ConvexPolygon
-import LeanComputationalGeometry.Extremal.OrderType
-import LeanComputationalGeometry.Distance
-import Mathlib.Analysis.SpecialFunctions.Complex.Arg
-import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
-import Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic
+module
+
+public import LeanComputationalGeometry.Extremal.ConvexPolygon
+public import LeanComputationalGeometry.Extremal.OrderType
+public import LeanComputationalGeometry.Distance
+public import Mathlib.Analysis.SpecialFunctions.Complex.Arg
+public import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
+public import Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic
+
+@[expose] public section
 
 /-!
 # Support function and width of a convex polygon

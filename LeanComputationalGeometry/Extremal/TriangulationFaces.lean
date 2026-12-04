@@ -1,4 +1,8 @@
-import LeanComputationalGeometry.Extremal.Triangulation
+module
+
+public import LeanComputationalGeometry.Extremal.Triangulation
+
+@[expose] public section
 
 /-!
 # Triangles with disjoint interiors meet edge to edge

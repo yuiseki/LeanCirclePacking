@@ -1,4 +1,8 @@
-import LeanComputationalGeometry.Polygon.Jordan
+module
+
+public import LeanComputationalGeometry.Polygon.Jordan
+
+@[expose] public section
 
 /-!
 # Diagonals and the two sides of a diagonal

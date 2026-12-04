@@ -1,9 +1,13 @@
-import Mathlib.Analysis.SpecialFunctions.Sqrt
-import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
-import Mathlib.Analysis.Real.Pi.Bounds
-import Mathlib.Geometry.Euclidean.Triangle
-import LeanComputationalGeometry.Distance
-import LeanComputationalGeometry.Orientation
+module
+
+public import Mathlib.Analysis.SpecialFunctions.Sqrt
+public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+public import Mathlib.Analysis.Real.Pi.Bounds
+public import Mathlib.Geometry.Euclidean.Triangle
+public import LeanComputationalGeometry.Distance
+public import LeanComputationalGeometry.Orientation
+
+@[expose] public section
 
 /-! # Local inequality in the elementary proof of Oler's bound
 

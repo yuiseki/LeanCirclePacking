@@ -1,6 +1,10 @@
-import LeanComputationalGeometry.Polygon.Ear
-import Mathlib.Analysis.LocallyConvex.Separation
-import Mathlib.Analysis.Convex.Topology
+module
+
+public import LeanComputationalGeometry.Polygon.Ear
+public import Mathlib.Analysis.LocallyConvex.Separation
+public import Mathlib.Analysis.Convex.Topology
+
+@[expose] public section
 
 /-!
 # Convex polygons

@@ -1,4 +1,8 @@
-import LeanComputationalGeometry.Segment
+module
+
+public import LeanComputationalGeometry.Segment
+
+@[expose] public section
 
 /-!
 # Exact integer coordinates

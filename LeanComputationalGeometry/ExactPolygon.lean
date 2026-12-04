@@ -1,6 +1,10 @@
-import LeanComputationalGeometry.Exact
-import LeanComputationalGeometry.Triangle
-import LeanComputationalGeometry.Polygon.Certificate
+module
+
+public import LeanComputationalGeometry.Exact
+public import LeanComputationalGeometry.Triangle
+public import LeanComputationalGeometry.Polygon.Certificate
+
+@[expose] public section
 
 /-!
 # Exact integer geometry for triangles and polygons

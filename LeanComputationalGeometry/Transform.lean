@@ -1,6 +1,10 @@
-import LeanComputationalGeometry.Circle
-import LeanComputationalGeometry.Polygon.Convex
-import LeanComputationalGeometry.Polygon.EraseVertex
+module
+
+public import LeanComputationalGeometry.Circle
+public import LeanComputationalGeometry.Polygon.Convex
+public import LeanComputationalGeometry.Polygon.EraseVertex
+
+@[expose] public section
 
 /-!
 # Geometric transformations, duality and a reduction

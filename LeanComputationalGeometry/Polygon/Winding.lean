@@ -1,4 +1,8 @@
-import LeanComputationalGeometry.Polygon.SignedArea
+module
+
+public import LeanComputationalGeometry.Polygon.SignedArea
+
+@[expose] public section
 
 /-!
 # Winding numbers by oriented ray crossings

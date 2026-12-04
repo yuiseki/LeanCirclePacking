@@ -1,6 +1,10 @@
-import LeanComputationalGeometry.Point
-import LeanComputationalGeometry.Extremal.Packing.Basic
-import Mathlib.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
+module
+
+public import LeanComputationalGeometry.Point
+public import LeanComputationalGeometry.Extremal.Packing.Basic
+public import Mathlib.MeasureTheory.Measure.Lebesgue.VolumeOfBalls
+
+@[expose] public section
 
 /-! # Lebesgue area of planar disks -/
 

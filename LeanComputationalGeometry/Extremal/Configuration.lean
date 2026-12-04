@@ -1,6 +1,10 @@
-import LeanComputationalGeometry.Extremal.Maximin
-import Mathlib.Topology.MetricSpace.Bounded
-import Mathlib.Analysis.Normed.Module.Basic
+module
+
+public import LeanComputationalGeometry.Extremal.Maximin
+public import Mathlib.Topology.MetricSpace.Bounded
+public import Mathlib.Analysis.Normed.Module.Basic
+
+@[expose] public section
 
 /-!
 # Extremal problems on finite configurations: the general theory

@@ -1,7 +1,11 @@
-import LeanComputationalGeometry.Segment
-import Mathlib.Analysis.Convex.Hull
-import Mathlib.Analysis.Convex.Combination
-import Mathlib.Topology.Algebra.Order.Field
+module
+
+public import LeanComputationalGeometry.Segment
+public import Mathlib.Analysis.Convex.Hull
+public import Mathlib.Analysis.Convex.Combination
+public import Mathlib.Topology.Algebra.Order.Field
+
+@[expose] public section
 
 /-!
 # Triangles

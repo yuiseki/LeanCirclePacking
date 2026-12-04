@@ -1,8 +1,12 @@
-import LeanComputationalGeometry.Extremal.Packing.Oler
-import LeanComputationalGeometry.Extremal.Packing.SimplicialComplex
-import LeanComputationalGeometry.Polygon.StrictConvex
-import LeanComputationalGeometry.Polygon.ConvexRegion
-import Mathlib.Geometry.Euclidean.Angle.Unoriented.TriangleInequality
+module
+
+public import LeanComputationalGeometry.Extremal.Packing.Oler
+public import LeanComputationalGeometry.Extremal.Packing.SimplicialComplex
+public import LeanComputationalGeometry.Polygon.StrictConvex
+public import LeanComputationalGeometry.Polygon.ConvexRegion
+public import Mathlib.Geometry.Euclidean.Angle.Unoriented.TriangleInequality
+
+@[expose] public section
 
 /-! # Strictly convex quadrilaterals for Oler's local estimate -/
 

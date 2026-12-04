@@ -1,6 +1,10 @@
-import LeanComputationalGeometry.Polygon.EarRegion
-import LeanComputationalGeometry.Polygon.WindingArea
-import LeanComputationalGeometry.Distance
+module
+
+public import LeanComputationalGeometry.Polygon.EarRegion
+public import LeanComputationalGeometry.Polygon.WindingArea
+public import LeanComputationalGeometry.Distance
+
+@[expose] public section
 
 /-!
 # Winding numbers of simple polygons

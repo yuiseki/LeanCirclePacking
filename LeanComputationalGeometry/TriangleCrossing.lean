@@ -1,5 +1,9 @@
-import LeanComputationalGeometry.Triangle
-import Mathlib.Topology.Order.IntermediateValue
+module
+
+public import LeanComputationalGeometry.Triangle
+public import Mathlib.Topology.Order.IntermediateValue
+
+@[expose] public section
 
 /-!
 # Segments meeting a triangle

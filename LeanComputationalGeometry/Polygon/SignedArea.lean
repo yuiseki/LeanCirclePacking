@@ -1,5 +1,9 @@
-import LeanComputationalGeometry.Polygon.Basic
-import Mathlib.Algebra.BigOperators.Fin
+module
+
+public import LeanComputationalGeometry.Polygon.Basic
+public import Mathlib.Algebra.BigOperators.Fin
+
+@[expose] public section
 
 /-!
 # Signed area: the shoelace formula

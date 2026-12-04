@@ -1,5 +1,9 @@
-import LeanComputationalGeometry.Line
-import LeanComputationalGeometry.Segment
+module
+
+public import LeanComputationalGeometry.Line
+public import LeanComputationalGeometry.Segment
+
+@[expose] public section
 
 /-!
 # The closest point of a segment

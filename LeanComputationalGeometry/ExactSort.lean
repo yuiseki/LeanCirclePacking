@@ -1,5 +1,9 @@
-import LeanComputationalGeometry.Exact
-import Mathlib.Data.List.Perm.Basic
+module
+
+public import LeanComputationalGeometry.Exact
+public import Mathlib.Data.List.Perm.Basic
+
+@[expose] public section
 
 /-!
 # Sorting integer points lexicographically
