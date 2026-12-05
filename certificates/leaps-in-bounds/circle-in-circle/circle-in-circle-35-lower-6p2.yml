@@ -1,0 +1,15 @@
+constant: circle-in-circle-35
+bound: lower
+value: '6.2'
+kind: lean
+lean:
+  url: https://github.com/yuiseki/LeanCirclePacking/blob/PENDING/Challenge.lean
+  theorem: LeanCirclePacking.packing35_lower
+attestation:
+  by: PENDING
+  checker: PENDING
+  command: PENDING
+submitted_by: yuiseki
+date: PENDING
+notes: >-
+  Oler's inequality (Oler 1961, in the form of Folkman and Graham 1969) for n unit disks in a disk of radius R: n <= π(R-1)^2/(2√3) + π(R-1)/2 + 1, with no general-position assumption. With π < 63/20 and √3 > 17/10, the right side at R = 6.2 is less than 58211/1700 < 35, so R(35) > 6.2. The bound is not new mathematics beyond Oler's inequality; the contribution is the Lean proof. The theorem `LeanCirclePacking.packing35_lower` (Challenge.lean and Solution.lean, Lean and Mathlib v4.35.0) states RadicalLowerBound 35 with the definitions of IsPacking, LowerBound and radical unfolded into Mathlib's, so it matches the statement here by Iff.rfl. The proof modules, ported from LeanComputationalGeometry, take about 1.36 MB, over the 500 kB limit, and use Lean v4.35.0, hence the attestation. Formalized by AI coding agents directed by yuiseki.

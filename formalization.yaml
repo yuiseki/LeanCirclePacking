@@ -1,0 +1,81 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "Oler's inequality and lower bounds for packing unit circles in a circle"
+  description: >-
+    A Lean 4 and Mathlib proof of Oler's inequality for finite point sets with pairwise
+    distances at least one, without a general-position assumption, specialized to packings
+    of unit disks in a disk: n unit disks fit in a disk of radius R only if
+    n <= pi (R-1)^2 / (2 sqrt 3) + pi (R-1) / 2 + 1. With rational bounds on pi and sqrt 3
+    this gives fifteen explicit lower bounds R(n) >= v for n = 22 to 36, stated with the
+    Leaps in Bounds definitions unfolded to Mathlib's. The proofs are ported from
+    LeanComputationalGeometry.
+  authors:
+    - name: "yuiseki"
+      github: "yuiseki"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - name: "yuiseki"
+      github: "yuiseki"
+classification:
+  arxiv: ["math.MG"]
+  msc2020: ["52C15"]
+sources:
+  - title: "An inequality in the geometry of numbers"
+    authors: ["N. Oler"]
+    type: paper
+    location: "Acta Mathematica 105 (1961)"
+    relationship: formalizes
+    note: "Oler's inequality. Bibliographic details should be checked before publication."
+  - title: "A packing inequality for compact convex subsets of the plane"
+    authors: ["J. H. Folkman", "R. L. Graham"]
+    type: paper
+    location: "Canadian Mathematical Bulletin 12 (1969)"
+    relationship: formalizes
+    note: "Form of the inequality for planar simplicial complexes used by the proof (oler_global_bound). Bibliographic details should be checked before publication."
+related_formalizations:
+  - id: "https://github.com/yuiseki/LeanComputationalGeometry/tree/4b1c929238ea582d956a5de8214277f9c467db0a"
+    relationship: adapts
+    note: "Standalone module-system port of 64 modules; no LeanComputationalGeometry package dependency. See docs/MIGRATION.md."
+status:
+  scope: >-
+    Unconditional lower bounds R(n) >= 4.9, 5, 5.2, 5.3, 5.4, 5.5, 5.6, 5.7, 5.8, 5.9, 5.9,
+    6, 6.1, 6.2 and 6.3 for n = 22, ..., 36 unit circles packed in a circle. These are lower
+    bounds from a classical inequality, not optimal values, and are far below the best known
+    packings (about 5.44 to 6.75).
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+automation:
+  methods:
+    - method: agent
+      models: ["unrecorded"]
+      framework: "AI coding agents"
+      tool_setup: "The repository author directed AI coding agents that wrote the source proofs in LeanComputationalGeometry; the models used there were not recorded in its history. This port was prepared with Claude Code. Proofs are checked by the Lean kernel."
+      prompting_notes: "n/a"
+  notes: "Challenge.lean has fifteen intentional sorry holes for Comparator; Solution.lean contains the proofs. Comparator has not yet run on this repository: it needs a sandbox that the authoring machine does not allow, and the repository is not yet public, so its CI has not run."
+fidelity:
+  divergences: "No mathematical statement changes; module headers, public imports and three visibility changes support the Lean module system."
+review:
+  status: "self-assessed"
+  reviewers: ["none"]
+  notes: "No independent human review, Palomar review or third-party attestation has been received."
+alignment:
+  namespace: "LeanCirclePacking"
+  statements:
+    - {source: "circle-in-circle-22 lower bound 4.9", lean: "LeanCirclePacking.packing22_lower", module: "Challenge", status: "proved"}
+    - {source: "circle-in-circle-23 lower bound 5", lean: "LeanCirclePacking.packing23_lower", module: "Challenge", status: "proved"}
+    - {source: "circle-in-circle-24 lower bound 5.2", lean: "LeanCirclePacking.packing24_lower", module: "Challenge", status: "proved"}
+    - {source: "circle-in-circle-25 lower bound 5.3", lean: "LeanCirclePacking.packing25_lower", module: "Challenge", status: "proved"}
+    - {source: "circle-in-circle-26 lower bound 5.4", lean: "LeanCirclePacking.packing26_lower", module: "Challenge", status: "proved"}
+    - {source: "circle-in-circle-27 lower bound 5.5", lean: "LeanCirclePacking.packing27_lower", module: "Challenge", status: "proved"}
+    - {source: "circle-in-circle-28 lower bound 5.6", lean: "LeanCirclePacking.packing28_lower", module: "Challenge", status: "proved"}
+    - {source: "circle-in-circle-29 lower bound 5.7", lean: "LeanCirclePacking.packing29_lower", module: "Challenge", status: "proved"}
+    - {source: "circle-in-circle-30 lower bound 5.8", lean: "LeanCirclePacking.packing30_lower", module: "Challenge", status: "proved"}
+    - {source: "circle-in-circle-31 lower bound 5.9", lean: "LeanCirclePacking.packing31_lower", module: "Challenge", status: "proved"}
+    - {source: "circle-in-circle-32 lower bound 5.9", lean: "LeanCirclePacking.packing32_lower", module: "Challenge", status: "proved"}
+    - {source: "circle-in-circle-33 lower bound 6", lean: "LeanCirclePacking.packing33_lower", module: "Challenge", status: "proved"}
+    - {source: "circle-in-circle-34 lower bound 6.1", lean: "LeanCirclePacking.packing34_lower", module: "Challenge", status: "proved"}
+    - {source: "circle-in-circle-35 lower bound 6.2", lean: "LeanCirclePacking.packing35_lower", module: "Challenge", status: "proved"}
+    - {source: "circle-in-circle-36 lower bound 6.3", lean: "LeanCirclePacking.packing36_lower", module: "Challenge", status: "proved"}
+acknowledgements: "Mathlib; LeanComputationalGeometry; Leaps in Bounds for the formal statement format."

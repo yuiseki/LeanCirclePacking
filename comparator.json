@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "LeanCirclePacking.packing22_lower",
+    "LeanCirclePacking.packing23_lower",
+    "LeanCirclePacking.packing24_lower",
+    "LeanCirclePacking.packing25_lower",
+    "LeanCirclePacking.packing26_lower",
+    "LeanCirclePacking.packing27_lower",
+    "LeanCirclePacking.packing28_lower",
+    "LeanCirclePacking.packing29_lower",
+    "LeanCirclePacking.packing30_lower",
+    "LeanCirclePacking.packing31_lower",
+    "LeanCirclePacking.packing32_lower",
+    "LeanCirclePacking.packing33_lower",
+    "LeanCirclePacking.packing34_lower",
+    "LeanCirclePacking.packing35_lower",
+    "LeanCirclePacking.packing36_lower"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
