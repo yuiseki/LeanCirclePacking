@@ -1,0 +1,16 @@
+pending   circle-in-circle-4-lower-1-sqrt2
+pending   circle-in-circle-6-lower-3
+pending   circle-in-circle-7-lower-3
+3015 certificates: 2990 verified, 22 attested, 3 awaiting verification
+new circle-in-circle-4 lower bound: none -> 1+\sqrt{2}
+new circle-in-circle-6 lower bound: none -> 3
+new circle-in-circle-7 lower bound: none -> 3
+Checking 0 witnesses and 3 Lean proofs with the checkers at cbc48d5
+Lean: 3 of 3 ok (25.8s)
+
+3 of 3 certificates passed
+
+real	0m37.118s
+user	0m35.450s
+sys	0m7.375s
+== done == 0

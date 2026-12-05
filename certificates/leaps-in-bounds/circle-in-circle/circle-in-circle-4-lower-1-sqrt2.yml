@@ -1,0 +1,11 @@
+constant: circle-in-circle-4
+bound: lower
+value: '1+\sqrt{2}'
+kind: lean
+lean:
+  module: LeapsInBounds.Proofs.CircleInCircleLeanCertificate
+  theorem: LeapsInBounds.Proofs.CircleInCircleLeanCertificate.radicalLowerBound_four
+submitted_by: yuiseki
+date: 2026-12-05
+notes: >-
+  The classical angular argument (Graham 1968): sorted by angle about the container's center, two of the n centers are at most 2π/n apart, so R >= 1 + 2 / max(1, 2 sin(π/n)), which is 1 + √2 for n = 4. Formalized in Lean by AI coding agents directed by yuiseki, ported from LeanComputationalGeometry; it imports only the trusted statement, CircleInCircleBasic and Mathlib.
