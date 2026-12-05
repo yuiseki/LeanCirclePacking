@@ -1,8 +1,10 @@
 # Submission to Leaps in Bounds and Palomar
 
-Status on 2026-12-05: nothing has been submitted. This repository has no
-public remote yet, so no public commit, CI run, Palomar entry or attestation
-exists. Every certificate below that needs one of these says `PENDING`.
+Status on 2026-12-05: nothing has been submitted. The repository is public at
+<https://github.com/yuiseki/LeanCirclePacking>. The proof commit
+`349b1d3238d8d567e6bdb8dff501899da308a653` passed [CI run 47453807685](https://github.com/yuiseki/LeanCirclePacking/actions/runs/47453807685), including both Comparator modes. No
+Palomar entry or attestation exists, so the attested certificates still say
+`PENDING`; use that commit for `--commit`.
 
 Leaps in Bounds was checked at `main` =
 `cbc48d5282a51b9dcf0d0cab440239f67dcbf9cc` (2026-12-04). Its circle-in-circle
@@ -126,7 +128,7 @@ position (`PlanarSimplicialComplex.oler_global_bound`, `oler_bound_in_disk`).
 Whether Palomar accepts that framing is unknown; a rejection is permanent for
 that submission.
 
-Steps, after the repository is public and its CI has passed:
+Steps (the repository is public and its CI has passed):
 
 1. Run Palomar's reusable workflow
    `PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml`, at a
@@ -167,7 +169,7 @@ python3 scripts/make_leaps_certificates.py --commit <public commit> \
 | axiom audit (`LeanCirclePacking/Axioms.lean`, 27 theorems) | local | each depends on exactly `propext`, `Classical.choice`, `Quot.sound` |
 | Lean kernel replay (`leanchecker`) of all 64 ported modules, the bridge, the root and `Solution` | local | see `docs/VERIFICATION.md` |
 | `lake comparator` regular and `--paranoid` | local | not run: Lake's sandbox stops at `bwrap: setting up uid map: Permission denied`. No host setting was changed and the unsandboxed mode was not used |
-| `lake comparator` regular and `--paranoid` (Lean kernel, `leanchecker-paranoid`, `lean4lean`, `nanoda`, `con-leche`, `con-ron`) | CI | configured in `.github/workflows/lean.yml`; runs once the repository is public |
+| `lake comparator` regular and `--paranoid` (Lean kernels, `lean4lean`, `nanoda`, `con-leche`, `con-ron`) | CI, [run 47453807685](https://github.com/yuiseki/LeanCirclePacking/actions/runs/47453807685) | both passed: `Your solution is okay!` |
 
 ## Before submitting
 
@@ -177,6 +179,5 @@ python3 scripts/make_leaps_certificates.py --commit <public commit> \
   so; this port was prepared with Claude Code.
 - Check the bibliographic details of Oler (1961), Folkman and Graham (1969)
   and Graham (1968).
-- Publish the repository and let its CI pass; record the run.
 - Recheck Leaps in Bounds `main` for changes to the statements, the checker
   or existing circle-in-circle lower certificates, and Palomar's policy.

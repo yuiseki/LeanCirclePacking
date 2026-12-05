@@ -24,17 +24,24 @@ The full build of the ported library takes about 70 s of wall time with four
 cores once Mathlib is unpacked; the largest module, `OlerComplex.lean`
 (5,567 lines), builds in about 23 s.
 
-## Comparator
+## Comparator (GitHub Actions)
 
-`python3 scripts/run_comparator.py` and `--paranoid` both stop before
+Locally, `python3 scripts/run_comparator.py` and `--paranoid` stop before
 checking, with `bwrap: setting up uid map: Permission denied`: this machine
 does not allow the unprivileged user namespace that Lake's sandbox needs. No
-host setting was changed and the unsandboxed mode was not used. The CI
-workflow runs both modes on GitHub's Ubuntu runners, where the paranoid mode
-also runs `leanchecker-paranoid`, `lean4lean`, `nanoda`, `con-leche` and
-`con-ron`. That run will happen when the repository is published; until then
-there is no Comparator verdict, Lean kernel replay through Comparator, or
-NanoDa result for this repository.
+host setting was changed and the unsandboxed mode was not used.
+
+[GitHub Actions run 47453807685](https://github.com/yuiseki/LeanCirclePacking/actions/runs/47453807685), commit `349b1d3238d8d567e6bdb8dff501899da308a653`, Ubuntu runner, Lean
+4.35.0's bundled Lake Comparator, all steps successful:
+
+| Step | Result |
+|---|---|
+| hygiene, generated files, `lake build`, axiom audit, 14 tests, `leanchecker` | success |
+| `lake comparator --config=comparator.json` | the 15 theorems exported from Challenge and Solution; `Lean default kernel accepts the solution`; `Your solution is okay!` |
+| `lake comparator --config=comparator.json --paranoid` | accepted by the Lean paranoid kernel, lean4lean (`checked 51730 declarations`), nanoda, con-leche and con-ron (`accepted 51733 declarations (--verified)`) and the Lean default kernel; `Your solution is okay!` |
+
+This is the project's own CI, not a Palomar verification or an independent
+review.
 
 ## Leaps in Bounds, commit `cbc48d5282a51b9dcf0d0cab440239f67dcbf9cc`
 

@@ -58,7 +58,7 @@ automation:
       framework: "Claude Code"
       tool_setup: "Port to this standalone module-system project, statement generation, verification scripts and documents, directed by the repository author."
       prompting_notes: "n/a"
-  notes: "Challenge.lean has fifteen intentional sorry holes for Comparator; Solution.lean contains the proofs. Comparator has not yet run on this repository: it needs a sandbox that the authoring machine does not allow, and the repository is not yet public, so its CI has not run."
+  notes: "Challenge.lean has fifteen intentional sorry holes for Comparator; Solution.lean contains the proofs. GitHub Actions run https://github.com/yuiseki/LeanCirclePacking/actions/runs/47453807685 passed regular and paranoid Lake Comparator checks (Lean, lean4lean, nanoda, con-leche and con-ron kernels) for proof commit 349b1d3238d8d567e6bdb8dff501899da308a653. This is project CI evidence, not Palomar registration or independent review."
 fidelity:
   divergences: "No mathematical statement changes; module headers, public imports and three visibility changes support the Lean module system."
 review:
