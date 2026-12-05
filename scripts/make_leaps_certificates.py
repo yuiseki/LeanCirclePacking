@@ -77,7 +77,7 @@ def yaml(n: int, value: str, args) -> str:
             "  by: Palomar",
             "  checker: https://github.com/PalomarRegistry/PalomarSubmission/blob/"
             f"{args.workflow_commit}/.github/workflows/submission.yml",
-            "  command: Palomar's submission workflow (Comparator, with the Lean kernel and nanoda)",
+            "  command: Palomar's submission workflow (Comparator, with the Lean kernel, nanoda and con-ron)",
             "  notes: Registered as https://palomar-registry.org/entry?id="
             f"{args.palomar_id}&version={args.palomar_version}",
         ]

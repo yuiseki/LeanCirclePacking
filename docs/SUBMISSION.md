@@ -14,14 +14,17 @@
   statement alignment, definition fidelity and proof account checks were not
   run; none of them has been passed.
 - The present version adds the general theorems that were already proved to
-  the compared statements (below). Nothing else has been submitted: no new
-  Palomar entry and no Leaps in Bounds pull request.
-- The Lean content of this version is that of commit
-  `54041aa5e45f8cc4a03d832e023d9657f5ffa1c9`, which passed
-  [CI run 47486692413](https://github.com/yuiseki/LeanCirclePacking/actions/runs/47486692413),
-  including both Comparator modes (`docs/VERIFICATION.md`). Resubmit the
-  latest commit of `main` whose own CI has passed (later commits change only
-  documents), with the configuration path `comparator.json`.
+  the compared statements (below). Palomar registered it as
+  [PALOMAR-2026-12-05-000031 v1](https://palomar-registry.org/entry?id=PALOMAR-2026-12-05-000031&version=1)
+  at source commit `c248772fad11ccbcf2fcbd3831b79c707833018a`, with workflow
+  commit `c24b5f1d249c7ada417b13c4875b126a40b693eb` (nanoda and con-ron
+  kernels), status `registered`, empty `definition_names` and trust level
+  `high`. The automated review found no blocking problem; its one note, on how
+  the abstract and step 7 of `docs/PROOF.md` described the disk perimeter bound,
+  is addressed in `fe53f2bc767b48e4ae92f2c3c7876cd0a029abab`, which changes only
+  documents. The entry's abstract is the one at `c248772`.
+- The attested Leaps in Bounds certificates for N = 22 to 36 in
+  `certificates/leaps-in-bounds/circle-in-circle/` point at that entry.
 
 ## What is compared
 
