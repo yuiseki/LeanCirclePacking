@@ -13,8 +13,10 @@ A snapshot of the trusted definitions in Leaps in Bounds commit
 `formal/LeapsInBounds/Statements/CircleInCircle.lean`, copied so that the
 check runs in this project's Lean version. Each theorem checks by `Iff.rfl`
 that the type of a Challenge declaration is the snapshot's
-`RadicalLowerBound`. `research/leaps-external/StatementMatch.lean` makes the
-same check against the real files, inside the Leaps in Bounds project.
+`RadicalLowerBound`, or, for the two general packing theorems, that their
+hypothesis is the snapshot's `IsPacking R c`.
+`research/leaps-external/StatementMatch.lean` makes the same checks against
+the real files, inside the Leaps in Bounds project.
 -/
 
 namespace LeapsInBounds
@@ -40,6 +42,20 @@ end CircleInCircle
 end LeapsInBounds
 
 namespace LeanCirclePacking
+
+theorem unit_disk_packing_count_bound_hypothesis_is_isPacking :
+    (type_of% @LeanCirclePacking.unit_disk_packing_count_bound) ↔
+    ∀ {n : ℕ}, 1 ≤ n → ∀ {R : ℝ} {c : Fin n → LeapsInBounds.CircleInCircle.Plane},
+      LeapsInBounds.CircleInCircle.IsPacking R c →
+        (n : ℝ) ≤ Real.pi * (R - 1) ^ 2 / (2 * Real.sqrt 3) + Real.pi * (R - 1) / 2 + 1 :=
+  Iff.rfl
+
+theorem unit_disk_packing_radius_lower_bound_hypothesis_is_isPacking :
+    (type_of% @LeanCirclePacking.unit_disk_packing_radius_lower_bound) ↔
+    ∀ {n : ℕ}, 1 ≤ n → ∀ {R : ℝ} {c : Fin n → LeapsInBounds.CircleInCircle.Plane},
+      LeapsInBounds.CircleInCircle.IsPacking R c →
+        1 - Real.sqrt 3 / 2 + Real.sqrt (3 / 4 + 2 * Real.sqrt 3 / Real.pi * ((n : ℝ) - 1)) ≤ R :=
+  Iff.rfl
 
 theorem packing22_lower_matches_external :
     (type_of% LeanCirclePacking.packing22_lower) ↔

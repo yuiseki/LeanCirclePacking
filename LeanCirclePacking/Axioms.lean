@@ -10,6 +10,22 @@ both and keeps whichever is imported first, so importing both could audit a
 standard axioms; a new axiom, `sorry` or `native_decide` anywhere in its proof
 fails this build. -/
 
+/-- info: 'LeanCirclePacking.folkman_graham_oler_inequality' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms LeanCirclePacking.folkman_graham_oler_inequality
+
+/-- info: 'LeanCirclePacking.oler_inequality_in_disk' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms LeanCirclePacking.oler_inequality_in_disk
+
+/-- info: 'LeanCirclePacking.unit_disk_packing_count_bound' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms LeanCirclePacking.unit_disk_packing_count_bound
+
+/-- info: 'LeanCirclePacking.unit_disk_packing_radius_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs (whitespace := lax) in
+#print axioms LeanCirclePacking.unit_disk_packing_radius_lower_bound
+
 /-- info: 'LeanCirclePacking.packing22_lower' depends on axioms: [propext, Classical.choice, Quot.sound] -/
 #guard_msgs (whitespace := lax) in
 #print axioms LeanCirclePacking.packing22_lower

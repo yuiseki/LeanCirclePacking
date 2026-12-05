@@ -48,10 +48,26 @@ class GeneratorTests(unittest.TestCase):
             block = block[: block.index("sorry")]
             self.assertIn(f"Fin {n} →", block)
 
+    def test_general_theorems_come_first_and_are_holes_in_challenge(self):
+        challenge = (ROOT / "Challenge.lean").read_text()
+        solution = (ROOT / "Solution.lean").read_text()
+        self.assertEqual([g[0] for g in GEN.GENERAL], [
+            "folkman_graham_oler_inequality", "oler_inequality_in_disk",
+            "unit_disk_packing_count_bound", "unit_disk_packing_radius_lower_bound"])
+        for thm, _, stmt, _ in GEN.GENERAL:
+            with self.subTest(thm=thm):
+                self.assertIn(f"theorem {thm} {stmt} := by\n  sorry\n", challenge)
+                self.assertIn(f"theorem {thm} {stmt} :=", solution)
+        # No definitions of this project in the general statements.
+        for word in ("PlanarSimplicialComplex", "UnfoldedPacking", "olerFunctional",
+                     "ComputationalGeometry"):
+            self.assertNotIn(word, challenge)
+
     def test_candidates_match_comparator_and_bounds(self):
         import json
         config = json.loads((ROOT / "comparator.json").read_text())
-        self.assertEqual(config["theorem_names"],
+        self.assertEqual(config["theorem_names"], GEN.theorem_names())
+        self.assertEqual(config["theorem_names"][4:],
                          [f"LeanCirclePacking.packing{n}_lower" for n in GEN.BOUNDS])
         folder = ROOT / "certificates" / "leaps-in-bounds" / "circle-in-circle"
         for n, value in GEN.BOUNDS.items():

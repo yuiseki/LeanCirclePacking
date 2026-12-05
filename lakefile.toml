@@ -1,6 +1,6 @@
 name = "lean-circle-packing"
 version = "0.1.0"
-defaultTargets = ["LeanComputationalGeometry", "LeanCirclePacking", "Challenge", "Solution", "LeanCirclePackingAudit", "ExternalStatementMatch"]
+defaultTargets = ["LeanComputationalGeometry", "LeanCirclePacking", "Challenge", "Solution", "LeanCirclePackingAudit", "ExternalStatementMatch", "StatementSanity"]
 
 [[require]]
 name = "mathlib"
@@ -30,3 +30,7 @@ roots = ["LeanCirclePacking.Axioms"]
 [[lean_lib]]
 name = "ExternalStatementMatch"
 roots = ["ExternalStatementMatch"]
+
+[[lean_lib]]
+name = "StatementSanity"
+roots = ["StatementSanity"]

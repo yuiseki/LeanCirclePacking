@@ -18,7 +18,12 @@ class ComparatorRunnerTests(unittest.TestCase):
             set(config),
             {"challenge_module", "solution_module", "theorem_names", "definition_names", "permitted_axioms"},
         )
-        self.assertEqual(len(config["theorem_names"]), 15)
+        self.assertEqual(len(config["theorem_names"]), 19)
+        self.assertEqual(config["definition_names"], [])
+        self.assertEqual(config["permitted_axioms"], ["propext", "Quot.sound", "Classical.choice"])
+        for general in ("folkman_graham_oler_inequality", "oler_inequality_in_disk",
+                        "unit_disk_packing_count_bound", "unit_disk_packing_radius_lower_bound"):
+            self.assertIn(f"LeanCirclePacking.{general}", config["theorem_names"])
 
     def test_regular_mode_invokes_builtin_lake_comparator(self):
         with patch.object(RUNNER.subprocess, "run") as run:

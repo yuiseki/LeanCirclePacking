@@ -20,14 +20,16 @@ jobs:
         run: python3 scripts/check_proof_hygiene.py
       - name: Generated statement files are up to date
         run: python3 scripts/gen_statements.py --check
-      - name: Build library, Challenge, Solution, statement match and axiom audit
+      - name: Build library, Challenge, Solution, statement match, sanity checks and axiom audit
         run: lake build
       - name: Run public theorem axiom audit
         run: lake build LeanCirclePackingAudit
+      - name: Challenge and Solution declare identical types
+        run: python3 scripts/compare_statements.py
       - name: Script tests and Lean rejection tests
         run: python3 -m unittest discover -s tests -v
       - name: Replay the proof modules with the Lean kernel checker
-        run: lake env leanchecker LeanCirclePacking.Oler LeanCirclePacking Solution
+        run: lake env leanchecker LeanCirclePacking.Oler LeanCirclePacking Solution StatementSanity
       - name: Compare Challenge and Solution with bundled Lake Comparator
         run: python3 scripts/run_comparator.py
       - name: Replay proofs with paranoid kernel checks

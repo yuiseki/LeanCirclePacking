@@ -2,6 +2,10 @@
   "challenge_module": "Challenge",
   "solution_module": "Solution",
   "theorem_names": [
+    "LeanCirclePacking.folkman_graham_oler_inequality",
+    "LeanCirclePacking.oler_inequality_in_disk",
+    "LeanCirclePacking.unit_disk_packing_count_bound",
+    "LeanCirclePacking.unit_disk_packing_radius_lower_bound",
     "LeanCirclePacking.packing22_lower",
     "LeanCirclePacking.packing23_lower",
     "LeanCirclePacking.packing24_lower",

@@ -6,7 +6,7 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 FORBIDDEN = re.compile(r"\b(?:sorry|admit|native_decide|axiom)\b|Lean\.ofReduceBool")
-EXPECTED_CHALLENGE_HOLES = 15
+EXPECTED_CHALLENGE_HOLES = 19
 
 
 def mask_comments_and_strings(text: str) -> str:
