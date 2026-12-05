@@ -49,9 +49,14 @@ status:
 automation:
   methods:
     - method: agent
-      models: ["unrecorded"]
-      framework: "AI coding agents"
-      tool_setup: "The repository author directed AI coding agents that wrote the source proofs in LeanComputationalGeometry; the models used there were not recorded in its history. This port was prepared with Claude Code. Proofs are checked by the Lean kernel."
+      models: ["GPT-6 Luna Medium"]
+      framework: "AI coding agent"
+      tool_setup: "The repository author directed GPT-6 Luna Medium, which wrote the source proofs in LeanComputationalGeometry. Proofs are checked by the Lean kernel."
+      prompting_notes: "n/a"
+    - method: agent
+      models: ["Claude Opus 5.5"]
+      framework: "Claude Code"
+      tool_setup: "Port to this standalone module-system project, statement generation, verification scripts and documents, directed by the repository author."
       prompting_notes: "n/a"
   notes: "Challenge.lean has fifteen intentional sorry holes for Comparator; Solution.lean contains the proofs. Comparator has not yet run on this repository: it needs a sandbox that the authoring machine does not allow, and the repository is not yet public, so its CI has not run."
 fidelity:

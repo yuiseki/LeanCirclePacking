@@ -48,6 +48,21 @@ class GeneratorTests(unittest.TestCase):
             block = block[: block.index("sorry")]
             self.assertIn(f"Fin {n} →", block)
 
+    def test_candidates_match_comparator_and_bounds(self):
+        import json
+        config = json.loads((ROOT / "comparator.json").read_text())
+        self.assertEqual(config["theorem_names"],
+                         [f"LeanCirclePacking.packing{n}_lower" for n in GEN.BOUNDS])
+        folder = ROOT / "certificates" / "leaps-in-bounds" / "circle-in-circle"
+        for n, value in GEN.BOUNDS.items():
+            with self.subTest(n=n):
+                text = (folder / f"circle-in-circle-{n}-lower-{value.replace('.', 'p')}.yml").read_text()
+                self.assertIn(f"constant: circle-in-circle-{n}\n", text)
+                self.assertIn(f"value: '{value}'\n", text)
+                self.assertIn(f"theorem: LeanCirclePacking.packing{n}_lower\n", text)
+                commit = re.search(r"LeanCirclePacking/blob/([^/]+)/Challenge.lean", text).group(1)
+                self.assertTrue(commit == "PENDING" or re.fullmatch(r"[0-9a-f]{40}", commit))
+
 
 if __name__ == "__main__":
     unittest.main()

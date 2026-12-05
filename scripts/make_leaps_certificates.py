@@ -50,7 +50,7 @@ def notes(n: int, value: str) -> str:
         f"Mathlib v4.35.0) states RadicalLowerBound {n} with the definitions of IsPacking, LowerBound and "
         f"radical unfolded into Mathlib's, so it matches the statement here by Iff.rfl. The proof modules, "
         f"ported from LeanComputationalGeometry, take about 1.36 MB, over the 500 kB limit, and use Lean "
-        f"v4.35.0, hence the attestation. Formalized by AI coding agents directed by yuiseki."
+        f"v4.35.0, hence the attestation. Proved in Lean by an AI agent, GPT-6 Luna Medium, directed by yuiseki, in LeanComputationalGeometry; ported here with Claude Code."
     )
     if n in (22, 23):
         text += (f" R(n) is nondecreasing, so the 2026 computer-assisted lower bound R(20) >= 5.122 "
