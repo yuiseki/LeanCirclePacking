@@ -35,7 +35,23 @@ hypothesis of `unit_disk_packing_count_bound` and
 with the ball radius changed from 1 to 2 in those two statements fails with 2
 errors.
 
-Comparator for this version: see the GitHub Actions section at the end.
+### GitHub Actions, commit `54041aa5e45f8cc4a03d832e023d9657f5ffa1c9`
+
+[Run 47486692413](https://github.com/yuiseki/LeanCirclePacking/actions/runs/47486692413),
+Ubuntu runner, Lean 4.35.0's bundled Lake Comparator, all steps successful:
+
+| Step | Result |
+|---|---|
+| hygiene, generated files, `lake build` (3011 jobs), axiom audit | success |
+| `scripts/compare_statements.py` | `19 declarations have identical types in Challenge and Solution` |
+| unit and Lean rejection tests | `Ran 21 tests`, OK |
+| `leanchecker LeanCirclePacking.Oler LeanCirclePacking Solution StatementSanity` | success |
+| `lake comparator --config=comparator.json` | the four general theorems and the fifteen bounds exported from Challenge and Solution; `Lean default kernel accepts the solution`; `Your solution is okay!` |
+| `lake comparator --config=comparator.json --paranoid` | accepted by the Lean paranoid kernel, lean4lean (`checked 51738 declarations`), nanoda, con-leche and con-ron (`accepted 51741 declarations (--verified)`) and the Lean default kernel; `Your solution is okay!` |
+
+Later commits change only documents; each has its own CI run on the
+repository's Actions page. This is the project's own CI, not a Palomar
+verification or an independent review.
 
 ## Fifteen compared theorems (commits up to `83a726f`)
 

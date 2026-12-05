@@ -16,8 +16,12 @@
 - The present version adds the general theorems that were already proved to
   the compared statements (below). Nothing else has been submitted: no new
   Palomar entry and no Leaps in Bounds pull request.
-- The candidate commit for resubmission and its CI run are recorded in
-  `docs/VERIFICATION.md`. Submit with the configuration path `comparator.json`.
+- The Lean content of this version is that of commit
+  `54041aa5e45f8cc4a03d832e023d9657f5ffa1c9`, which passed
+  [CI run 47486692413](https://github.com/yuiseki/LeanCirclePacking/actions/runs/47486692413),
+  including both Comparator modes (`docs/VERIFICATION.md`). Resubmit the
+  latest commit of `main` whose own CI has passed (later commits change only
+  documents), with the configuration path `comparator.json`.
 
 ## What is compared
 

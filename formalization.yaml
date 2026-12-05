@@ -69,7 +69,7 @@ automation:
       framework: "Claude Code"
       tool_setup: "Port to this standalone module-system project, the Mathlib-only public statements and their bridging proofs, statement generation, verification scripts and documents, directed by the repository author."
       prompting_notes: "n/a"
-  notes: "Challenge.lean has nineteen intentional sorry holes for Comparator; Solution.lean contains the proofs. GitHub Actions runs regular and paranoid Lake Comparator checks on every commit; docs/VERIFICATION.md records the run for the submitted commit. This is project CI evidence, not independent review."
+  notes: "Challenge.lean has nineteen intentional sorry holes for Comparator; Solution.lean contains the proofs. GitHub Actions runs regular and paranoid Lake Comparator checks on every commit; run https://github.com/yuiseki/LeanCirclePacking/actions/runs/47486692413 passed both, with the Lean, lean4lean, nanoda, con-leche and con-ron kernels, for commit 54041aa5e45f8cc4a03d832e023d9657f5ffa1c9, whose Lean files are those submitted (docs/VERIFICATION.md). This is project CI evidence, not independent review."
 fidelity:
   divergences: "No mathematical statement of the ported library changes. The compared statements unfold the library's definitions (PlanarSimplicialComplex, area, perimeter, Euler characteristic, the packing predicate) into Mathlib terms; each Solution proof applies the library theorem, so the unfolded statement is the library's by definition. The perimeter weight is a natural-number subtraction 2 - k, which never truncates because k <= 2 in a planar complex (incidentTriangles_card_le_two)."
 review:
