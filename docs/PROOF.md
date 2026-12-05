@@ -123,17 +123,31 @@ triangle and other edges in two. With step 5 this gives
 `generalPosition_oler_bound_by_hull_sides`: Oler's inequality with the hull's
 area and perimeter, for points with no three collinear.
 
-## 7. The perimeter bound from Cauchy's formula
+## 7. The perimeter bound by averaging bounding rectangles
 
-`Extremal/Width.lean`: the perimeter of a strictly convex polygon is the
-integral of its width over directions in `[0, π]`
-(`strictlyConvexSeq_perimeter_eq_integral_width`). A polygon in the disk of
-radius `ρ` has width at most `2ρ`, so its perimeter is at most `2πρ`
-(`strictlyConvexSeq_perimeter_le_two_pi_mul_radius`,
+`Extremal/Width.lean`. Let a strictly convex polygon lie in the disk of radius
+`ρ`. For each angle `θ`, take the bounding rectangle of the polygon with sides
+along the directions `θ` and `θ + π/2`. Going once around the polygon, the
+total variation of each coordinate is twice the polygon's width in that
+direction (`sum_abs_lf_eq_two_width`). So the sum, over the edges, of the L1
+lengths of the edge vectors in the rotated coordinates equals the rectangle's
+perimeter (`rect_perimeter_eq`). Each width is at most `2ρ`
+(`rotated_widthFn_le_two_mul_radius`), so this sum is at most `8ρ` for every
+`θ`. Averaged over a quarter turn `θ ∈ [0, π/2]`, the L1 length of a vector is
+`4/π` times its Euclidean length: the integral is `2‖v‖`
+(`integral_rotated_l1_vector`, summed over the edges in
+`integral_rotated_l1_sum`). Integrating the bound `8ρ` over the quarter turn
+gives `2 · perimeter ≤ 4πρ`, that is, perimeter at most `2πρ`
+(`strictlyConvexSeq_perimeter_le_two_pi_mul_radius`, applied to the hull in
 `perimeter_le_two_pi_mul_radius_of_hull_in_disk`). The hull's area is at most
 `πρ²` (`convexHull_volume_le_disk`). Together,
 `generalPosition_oler_area_bound_in_disk`: `n ≤ (2/√3) πρ² + πρ + 1` for
 points with no three collinear.
+
+As mathematical context, this is the averaging argument behind Cauchy's
+perimeter formula. The library also proves that formula
+(`strictlyConvexSeq_perimeter_eq_integral_width`), but the proofs of the
+compared statements do not use it.
 
 ## 8. Removing general position
 

@@ -9,8 +9,8 @@ project:
     total area of the triangles, P counts each edge (2 - k) times its length with k the number
     of triangles containing it, and chi is the Euler characteristic. Holes, isolated vertices
     and edges, and several components are allowed. From it, with a general-position
-    triangulation of the convex hull, Cauchy's perimeter formula and a perturbation-and-limit
-    argument, any n points pairwise at least one apart in a disk of radius rho, in any
+    triangulation of the convex hull, a perimeter bound obtained by averaging the perimeters
+    of rotated bounding rectangles over a quarter turn, and a perturbation-and-limit argument, any n points pairwise at least one apart in a disk of radius rho, in any
     position, satisfy n <= (2 pi/sqrt 3) rho^2 + pi rho + 1. Specialized to packings of
     n >= 1 unit disks in a disk of radius R, this gives
     n <= pi (R-1)^2/(2 sqrt 3) + pi (R-1)/2 + 1 and the corresponding lower bound on R. As
