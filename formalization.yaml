@@ -1,48 +1,59 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
 version: "v0.4"
 project:
-  name: "Oler's inequality and lower bounds for packing unit circles in a circle"
+  name: "Oler's inequality for finite planar point sets and complexes, with lower bounds for packing unit circles in a circle"
   description: >-
-    A Lean 4 and Mathlib proof of Oler's inequality for finite point sets with pairwise
-    distances at least one, without a general-position assumption, specialized to packings
-    of unit disks in a disk: n unit disks fit in a disk of radius R only if
-    n <= pi (R-1)^2 / (2 sqrt 3) + pi (R-1) / 2 + 1. With rational bounds on pi and sqrt 3
-    this gives fifteen explicit lower bounds R(n) >= v for n = 22 to 36, stated with the
-    Leaps in Bounds definitions unfolded to Mathlib's. The proofs are ported from
-    LeanComputationalGeometry.
-  authors:
-    - name: "yuiseki"
-      github: "yuiseki"
+    A Lean 4 and Mathlib formalization of Oler's inequality (1961) in the general form of
+    Folkman and Graham (1969): for a finite planar simplicial complex K whose vertices are
+    pairwise at least one apart, V(K) <= (2/sqrt 3) A(K) + P(K)/2 + chi(K), where A is the
+    total area of the triangles, P counts each edge (2 - k) times its length with k the number
+    of triangles containing it, and chi is the Euler characteristic. Holes, isolated vertices
+    and edges, and several components are allowed. From it, with a general-position
+    triangulation of the convex hull, Cauchy's perimeter formula and a perturbation-and-limit
+    argument, any n points pairwise at least one apart in a disk of radius rho, in any
+    position, satisfy n <= (2 pi/sqrt 3) rho^2 + pi rho + 1. Specialized to packings of
+    n >= 1 unit disks in a disk of radius R, this gives
+    n <= pi (R-1)^2/(2 sqrt 3) + pi (R-1)/2 + 1 and the corresponding lower bound on R. As
+    applications, fifteen explicit bounds R(n) >= 4.9, 5, 5.2, ..., 6.3 for n = 22 to 36 are
+    stated with the Leaps in Bounds definitions unfolded to Mathlib's. These are
+    formalizations of known theorems; the numerical bounds are not optimal. All statements
+    use Mathlib definitions only. The proofs are ported from LeanComputationalGeometry.
+  authors: ["yuiseki"]
   license: "Apache-2.0"
-  responsible_maintainers:
-    - name: "yuiseki"
-      github: "yuiseki"
+  responsible_maintainers: ["yuiseki"]
 classification:
   arxiv: ["math.MG"]
-  msc2020: ["52C15"]
+  msc2020: ["52C15", "52C05"]
 sources:
   - title: "An inequality in the geometry of numbers"
     authors: ["N. Oler"]
     type: paper
-    location: "Acta Mathematica 105 (1961)"
+    location: "Acta Mathematica 105 (1961), no. 1-2, 19-48. doi:10.1007/BF02559533"
     relationship: formalizes
-    note: "Oler's inequality. Bibliographic details should be checked before publication."
+    note: "Oler's inequality for a finite set of points pairwise at least one apart and a convex region containing it. Formalized here in the disk case for arbitrary finite sets (oler_inequality_in_disk); the version with the convex hull's own area and perimeter is proved only for points with no three collinear (see status.scope). Bibliographic data checked against Crossref on 2026-12-05."
   - title: "A packing inequality for compact convex subsets of the plane"
     authors: ["J. H. Folkman", "R. L. Graham"]
     type: paper
-    location: "Canadian Mathematical Bulletin 12 (1969)"
+    location: "Canadian Mathematical Bulletin 12 (1969), no. 6, 745-752. doi:10.4153/CMB-1969-096-7"
     relationship: formalizes
-    note: "Form of the inequality for planar simplicial complexes used by the proof (oler_global_bound). Bibliographic details should be checked before publication."
+    note: "The form of the inequality for finite planar simplicial complexes (folkman_graham_oler_inequality) and the proof by deleting a longest edge, with its three incidence cases. The Lean proof deletes a longest edge and splits on the number of triangles containing it (0, 1 or 2); the source comments attribute this case split to Folkman and Graham, but how closely the Lean proof, including its edge-flip and minimization steps, follows the paper has not been checked against the paper. Bibliographic data checked against Crossref on 2026-12-05."
 related_formalizations:
   - id: "https://github.com/yuiseki/LeanComputationalGeometry/tree/4b1c929238ea582d956a5de8214277f9c467db0a"
     relationship: adapts
-    note: "Standalone module-system port of 64 modules; no LeanComputationalGeometry package dependency. See docs/MIGRATION.md."
+    note: "The proofs were written there. This repository is a standalone module-system port of 64 of its modules, with no package dependency on it; statements and proofs are unchanged apart from module headers, public imports and three visibility changes. See docs/MIGRATION.md."
 status:
   scope: >-
-    Unconditional lower bounds R(n) >= 4.9, 5, 5.2, 5.3, 5.4, 5.5, 5.6, 5.7, 5.8, 5.9, 5.9,
-    6, 6.1, 6.2 and 6.3 for n = 22, ..., 36 unit circles packed in a circle. These are lower
-    bounds from a classical inequality, not optimal values, and are far below the best known
-    packings (about 5.44 to 6.75).
+    Proved, with Mathlib definitions only in the statements: the Folkman-Graham inequality for
+    every finite planar simplicial complex with unit-separated vertices; Oler's inequality in
+    a disk for every finite unit-separated set, with no general-position assumption; its
+    specialization to packings of n >= 1 unit disks in a disk and the resulting lower bound on
+    the container radius; and the fifteen bounds R(n) >= v for 22 <= n <= 36, which are far
+    below the best known packings (about 5.44 to 6.75) and not optimal. Not done: Oler's
+    inequality with the area and perimeter of the convex hull of an arbitrary finite set,
+    including degenerate (collinear) sets, as a direct statement; it is proved here only for
+    sets with no three collinear points (generalPosition_oler_bound_by_hull_sides, not part
+    of the compared statements), and the arbitrary-position result is given only in the disk
+    form. Oler's inequality for general convex regions other than disks is not formalized.
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: ["propext", "Classical.choice", "Quot.sound"]
@@ -56,18 +67,22 @@ automation:
     - method: agent
       models: ["Claude Opus 5.5"]
       framework: "Claude Code"
-      tool_setup: "Port to this standalone module-system project, statement generation, verification scripts and documents, directed by the repository author."
+      tool_setup: "Port to this standalone module-system project, the Mathlib-only public statements and their bridging proofs, statement generation, verification scripts and documents, directed by the repository author."
       prompting_notes: "n/a"
-  notes: "Challenge.lean has fifteen intentional sorry holes for Comparator; Solution.lean contains the proofs. GitHub Actions run https://github.com/yuiseki/LeanCirclePacking/actions/runs/47453807685 passed regular and paranoid Lake Comparator checks (Lean, lean4lean, nanoda, con-leche and con-ron kernels) for proof commit 349b1d3238d8d567e6bdb8dff501899da308a653. This is project CI evidence, not Palomar registration or independent review."
+  notes: "Challenge.lean has nineteen intentional sorry holes for Comparator; Solution.lean contains the proofs. GitHub Actions runs regular and paranoid Lake Comparator checks on every commit; docs/VERIFICATION.md records the run for the submitted commit. This is project CI evidence, not independent review."
 fidelity:
-  divergences: "No mathematical statement changes; module headers, public imports and three visibility changes support the Lean module system."
+  divergences: "No mathematical statement of the ported library changes. The compared statements unfold the library's definitions (PlanarSimplicialComplex, area, perimeter, Euler characteristic, the packing predicate) into Mathlib terms; each Solution proof applies the library theorem, so the unfolded statement is the library's by definition. The perimeter weight is a natural-number subtraction 2 - k, which never truncates because k <= 2 in a planar complex (incidentTriangles_card_le_two)."
 review:
   status: "self-assessed"
   reviewers: ["none"]
-  notes: "No independent human review, Palomar review or third-party attestation has been received."
+  notes: "No independent human review or third-party attestation. An earlier Palomar submission of commit 83a726f8790a69d6baf3d94886202c391317f190, which compared only the fifteen numerical bounds, passed mechanical verification and the Challenge rendering check and was rejected in editorial review on research interest, because those bounds are direct numerical corollaries of Oler's inequality. The metadata, statement alignment, definition fidelity and proof account checks were not run on it. This version adds the general theorems to the compared statements."
 alignment:
   namespace: "LeanCirclePacking"
   statements:
+    - {source: "Folkman-Graham (1969): V <= (2/sqrt 3) A + P/2 + chi for a finite planar simplicial complex with unit-separated vertices", lean: "LeanCirclePacking.folkman_graham_oler_inequality", module: "Challenge", status: "proved"}
+    - {source: "Oler (1961), disk case: n <= (2 pi/sqrt 3) rho^2 + pi rho + 1 for unit-separated points in a disk of radius rho", lean: "LeanCirclePacking.oler_inequality_in_disk", module: "Challenge", status: "proved"}
+    - {source: "Oler's inequality for n unit disks packed in a disk of radius R", lean: "LeanCirclePacking.unit_disk_packing_count_bound", module: "Challenge", status: "proved"}
+    - {source: "Lower bound on the container radius R for n unit disks", lean: "LeanCirclePacking.unit_disk_packing_radius_lower_bound", module: "Challenge", status: "proved"}
     - {source: "circle-in-circle-22 lower bound 4.9", lean: "LeanCirclePacking.packing22_lower", module: "Challenge", status: "proved"}
     - {source: "circle-in-circle-23 lower bound 5", lean: "LeanCirclePacking.packing23_lower", module: "Challenge", status: "proved"}
     - {source: "circle-in-circle-24 lower bound 5.2", lean: "LeanCirclePacking.packing24_lower", module: "Challenge", status: "proved"}

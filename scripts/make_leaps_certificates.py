@@ -43,7 +43,8 @@ def notes(n: int, value: str) -> str:
     text = (
         f"Oler's inequality (Oler 1961, in the form of Folkman and Graham 1969) for n unit disks "
         f"in a disk of radius R: n <= π(R-1)^2/(2√3) + π(R-1)/2 + 1, with no general-position "
-        f"assumption. With π < 63/20 and √3 > 17/10, the right side at R = {value} is less than "
+        f"assumption; this inequality is itself proved and compared in the same configuration as "
+        f"`LeanCirclePacking.unit_disk_packing_count_bound`. With π < 63/20 and √3 > 17/10, the right side at R = {value} is less than "
         f"{1 + Fraction(63, 68) * (q - 1) ** 2 + Fraction(63, 40) * (q - 1)} < {n}, so R({n}) > {value}. "
         f"The bound is not new mathematics beyond Oler's inequality; the contribution is the Lean proof. "
         f"The theorem `LeanCirclePacking.packing{n}_lower` (Challenge.lean and Solution.lean, Lean and "
